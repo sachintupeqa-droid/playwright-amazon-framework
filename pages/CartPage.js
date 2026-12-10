@@ -1,11 +1,11 @@
 class CartPage {
   constructor(page) {
     this.page = page;
-    this.cart = '#nav-cart';
+    this.cart = page.locator('#nav-cart');
   }
 
   async openCart() {
-    await this.page.click(this.cart);
+    await this.cart.click();
   }
 }
 module.exports = CartPage;
