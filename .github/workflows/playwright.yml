@@ -31,3 +31,11 @@ jobs:
         env:
           AMAZON_EMAIL: ${{ secrets.AMAZON_EMAIL }}
           AMAZON_PASSWORD: ${{ secrets.AMAZON_PASSWORD }}
+      - name: Upload Playwright Results
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+         name: playwright-results
+         path: |
+           playwright-report/
+           test-results/    
