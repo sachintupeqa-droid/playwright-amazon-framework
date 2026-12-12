@@ -28,3 +28,6 @@ jobs:
 
       - name: Run Playwright Tests
         run: npx playwright test
+        env:
+          AMAZON_EMAIL: ${{ secrets.AMAZON_EMAIL }}
+          AMAZON_PASSWORD: ${{ secrets.AMAZON_PASSWORD }}
